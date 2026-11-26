@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* ============ 页面整体 ============ */
+body {
+    margin: 0;
+    padding: 40px 16px;
+    background-color: #f4ece1;
+    background-image: linear-gradient(180deg, #f8f2e9 0%, #efe3d4 100%);
+    text-align: center;
+    font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #3a2c22;
+}
+
+/* 题目规定的样式：除 background-color 以外均不得修改 */
+.page {
+    display: inline-block;
+    background-color: #FFECD6;
+    box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+    text-align: left;
+    max-width: 720px;
+}
+
+/* ============ ③ 并集选择器：统一六个级别的标题 ============ */
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    font-family: Georgia, "Songti SC", "SimSun", serif;
+    font-weight: 700;
+    color: #7b3f16;
+}
+
+/* ============ ① 顶部标题区 ============ */
+.hero {
+    padding: 46px 44px 24px;
+    border-bottom: 1px solid #e6cba7;
+}
+.hero h1 {
+    font-size: 30px;
+    line-height: 1.45;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+.sub {
+    font-size: 13px;
+    color: #8a6a4f;
+    letter-spacing: 2px;
+}
+
+/* ============ ② 活动介绍区 ============ */
+.intro {
+    padding: 26px 44px 10px;
+}
+.intro h2 {
+    font-size: 22px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #dfb98f;
+    margin-bottom: 16px;
+}
+
+p {
+    margin: 0 0 14px;
+    text-align: justify;
+}
+/* ============ ⑥ 伪元素：首字母与首行 ============ */
+p::first-letter {
+    font-family: Georgia, "Songti SC", serif;
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #a8562a;
+    margin-right: 2px;
+}
+div::first-line {
+    letter-spacing: 0.4px;
+}
+
+/* ============ ④ ID 选择器：重要提示强调 ============ */
+p#intro {
+    font-size: 16px;
+    font-weight: 700;
+    color: #8f2f13;
+    background-color: #fff7ea;
+    border-left: 5px solid #d98b46;
+    padding: 12px 16px;
+    margin: 18px 0 10px;
+}
+
+/* ============ ③ 报名信息表格区 ============ */
+.schedule {
+    padding: 26px 44px 12px;
+}
+.schedule h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+th, td {
+    border-bottom: 1px solid #e3c7a3;
+    padding: 10px 9px;
+    text-align: left;
+    vertical-align: top;
+}
+th {
+    background-color: #f6dcbb;
+    color: #6f3a12;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #d3ab7d;
+}
+tr:nth-child(even) td {
+    background-color: #fff4e3;
+}
+.signup {
+    font-size: 13px;
+    color: #6b5747;
+    background-color: #fdf0dc;
+    border-bottom: none;
+}
+
+/* ============ ② 后代选择器：div 中 table 内的链接 ============ */
+div table a {
+    color: #8a4a1d;
+    font-size: 13px;
+    text-decoration: none;
+    border-bottom: 1px dotted #b07c47;
+}
+
+/* ============ ④ 页面链接区 ============ */
+.links {
+    padding: 22px 44px 8px;
+}
+.link-row a {
+    display: inline-block;
+    margin: 0 12px 10px 0;
+    padding: 9px 20px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* ============ ② 链接伪类 ============ */
+a:link {
+    color: #a3451a;
+    text-decoration: none;
+}
+a:visited {
+    color: #8a5a7a;
+}
+a:hover {
+    text-decoration: underline;
+}
+a:active {
+    color: #c0392b;
+}
+
+/* ============ ⑤ 带类名的链接（放在伪类之后，确保优先） ============ */
+a.red {
+    background-color: #c0392b;
+    color: #ffffff;
+    border: 1px solid #a52f22;
+}
+a.blue {
+    background-color: #2b5f9e;
+    color: #ffffff;
+    border: 1px solid #214c7f;
+}
+
+/* ============ ⑤ 底部公告区 ============ */
+.notice {
+    padding: 6px 44px 40px;
+    font-size: 13px;
+    color: #6b5747;
+}
+.notice p {
+    margin: 0 0 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #dcbf9c;
+    text-align: left;
+}
+.notice p::first-letter {
+    font-size: 1.2em;
+    color: #8f2f13;
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+    <div class="hero">
+        <h1>影像与文学讨论夜 · Film &amp; Literature Talk</h1>
+        <div class="sub">社团招新 · 每两周周五 19:00 · 文渊楼 B203</div>
+    </div>
+
+    <div class="intro">
+        <h2 id="intro">关于这场讨论夜</h2>
+        <p>这是一个把「看电影」和「读文字」放在同一张桌子上的社团。我们不急着给作品下结论，而是先把它放回它诞生的年代，看看镜头与句子各自藏着什么心事。每两周一期，由一位成员主讲，其余人带着问题来。</p>
+        <p>上一期我们重看了《千与千寻》，从无脸男的沉默聊到名字被夺走之后，一个人要怎么重新确认自己；也读过 The Little Prince，讨论「驯养」究竟是温柔还是占有。这一期，我们想把「影像如何改写文字」作为整晚的线索。</p>
+        <p id="intro">重要提示：本期为招新专场，主讲与讨论环节之后留 20 分钟自由交流；请带上你想分享的一部电影或一本书，哪怕只说三句话。</p>
+    </div>
+
+    <div class="schedule">
+        <h3>本期讨论排期</h3>
+        <table>
+            <tr>
+                <th>序号</th>
+                <th>成员</th>
+                <th>分享作品</th>
+                <th>讨论主题</th>
+                <th>时间</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td>林知远</td>
+                <td>《千与千寻》</td>
+                <td>名字与记忆：被夺走的部分如何归还</td>
+                <td>19:00</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td>周未晚</td>
+                <td>The Little Prince</td>
+                <td>驯养与告别：童话里的两种温柔</td>
+                <td>19:20</td>
+            </tr>
+            <tr>
+                <td>03</td>
+                <td>陈以宁</td>
+                <td>《一一》</td>
+                <td>长镜头里的家庭沉默</td>
+                <td>19:40</td>
+            </tr>
+            <tr>
+                <td>04</td>
+                <td>苏晓南</td>
+                <td>《活着》</td>
+                <td>文字与影像，哪一个更残忍</td>
+                <td>20:00</td>
+            </tr>
+            <tr>
+                <td>05</td>
+                <td>何书遥</td>
+                <td>《海边的卡夫卡》</td>
+                <td>双线叙事与命运的回声</td>
+                <td>20:20</td>
+            </tr>
+            <tr>
+                <td colspan="5" class="signup">更多片单与书目见 <a href="https://hongchenwusdnu.github.io/bookstore/job4.html">参考页面</a>；报名请在群内回复「影像与文学 + 姓名」。</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="links">
+        <div class="link-row">
+            <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期活动照片</a>
+            <a class="blue" href="job3.html">在线咨询活动详情</a>
+        </div>
+    </div>
+
+    <div class="notice">
+        <p>公告一：本期活动限 30 人，报名截止 11 月 28 日 20:00。<br>座位按报名先后安排，逾期不再加座，请谅解。</p>
+        <p>公告二：场地为文渊楼 B203，请提前十分钟入场签到。<br>现场提供热茶与投影，如需试映片段，请提前一天把文件发给社长。</p>
+        <p>公告三：本社不收取会费，欢迎带着一本书或一部电影来。<br>第一次参加的同学可以先旁听，觉得合适再加入。</p>
+    </div>
+
+</div>
+</body>
+</html>
